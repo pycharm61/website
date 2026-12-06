@@ -1,5 +1,3 @@
-import './style.css'
-
 const SERVICE_CATEGORIES = [
   {
     id: 'brows',
